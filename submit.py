@@ -6,7 +6,7 @@ from pathlib import Path, PurePosixPath
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Auto Submit")
-    parser.add_argument("local_file_path", help="path of local file to submit")
+    parser.add_argument("lab_dir", help="path of lab directory to submit")
 
     args = parser.parse_args()
     with open("security.json") as f:
@@ -16,24 +16,32 @@ if __name__ == "__main__":
     passwd = security['passwd']
     class_number = security['class_number']
 
-    local_file_path = Path(args.local_file_path)
-    remote_dir_path = PurePosixPath(f"/home/{student_id[:5]}/{student_id}")
-    print(f"{local_file_path} => {remote_dir_path}")
+    local_dir_path = Path(args.lab_dir)
+    remote_dir_path = PurePosixPath(f"/home/{student_id[:5]}/{student_id}/{local_dir_path.name}")
 
-    if local_file_path.suffix != ".c":
-        raise NameError(f"{local_file_path} should be C file")
+    if not local_dir_path.is_dir():
+        raise NameError(f"{local_dir_path} should be directory")
+    elif not all(f.suffix == '.c' for f in local_dir_path.iterdir()):
+        raise NameError(f"{local_dir_path} should be directory of C files")
 
     ssh = paramiko.SSHClient()
     ssh.set_missing_host_key_policy(paramiko.AutoAddPolicy())
     ssh.connect("cse.gist.ac.kr", username=student_id, password=passwd)
 
     scp = SCPClient(ssh.get_transport())
-    scp.put(str(local_file_path), str(remote_dir_path))
+    ssh.exec_command(f"mkdir {local_dir_path.name}")
 
-    file_name: str = local_file_path.name
-    lab_number = int(file_name.split('_')[0][2:])
-    print(f"~gs1401/bin/submit/ Lab{lab_number}_{class_number} {file_name}")
-    ssh.exec_command(f"~gs1401/bin/submit/ Lab{lab_number}_{class_number} {file_name}")
+    remote_files = []
+    for local_f in local_dir_path.iterdir():
+        remote_f = PurePosixPath(local_dir_path.name) / local_f.name
+        remote_files.append(remote_f)
+        print(f"{local_f} => {remote_f}")
+        scp.put(str(local_f), str(remote_f))
+
+    print()
+    cmd = f"~gs1401/bin/submit/ {local_dir_path.name}_{class_number} {' '.join(map(str, remote_files))}"
+    print(cmd)
+    ssh.exec_command(cmd)
 
     stdin, stdout, stderr = ssh.exec_command("~gs1401/bin/submit -check")
     print(stdout.read().decode())
