@@ -39,9 +39,8 @@ if __name__ == "__main__":
         scp.put(str(local_f), str(remote_f))
 
     print()
-    cmd = f"~gs1401/bin/submit/ {local_dir_path.name}_{class_number} {' '.join(map(str, remote_files))}"
+    cmd = f"~gs1401/bin/submit {local_dir_path.name}_{class_number} {' '.join(map(str, remote_files))}"
     print(cmd)
-    ssh.exec_command(cmd)
 
     stdin, stdout, stderr = ssh.exec_command("~gs1401/bin/submit -check")
     print(stdout.read().decode())
