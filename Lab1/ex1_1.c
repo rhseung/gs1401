@@ -1,9 +1,12 @@
 #include <stdio.h>
 
 int main() {
+    label:
     int a, b;
     printf("Enter two integers: ");
     scanf("%d %d", &a, &b);
+
+    goto label;
 
     printf("Sum: %d\n", a + b);
     printf("Difference: %d\n", a - b);

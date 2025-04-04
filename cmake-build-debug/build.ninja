@@ -49,11 +49,11 @@ cmake_ninja_workdir = D$:/Repo/c/cmake-build-debug/
 
 build cmake_object_order_depends_target_c: phony || .
 
-build CMakeFiles/c.dir/ex1_extra.c.obj: C_COMPILER__c_unscanned_Debug D$:/Repo/c/ex1_extra.c || cmake_object_order_depends_target_c
-  DEP_FILE = CMakeFiles\c.dir\ex1_extra.c.obj.d
+build CMakeFiles/c.dir/Lab4/ex4_extra2.c.obj: C_COMPILER__c_unscanned_Debug D$:/Repo/c/Lab4/ex4_extra2.c || cmake_object_order_depends_target_c
+  DEP_FILE = CMakeFiles\c.dir\Lab4\ex4_extra2.c.obj.d
   FLAGS = -g -std=gnu99 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\c.dir
-  OBJECT_FILE_DIR = CMakeFiles\c.dir
+  OBJECT_FILE_DIR = CMakeFiles\c.dir\Lab4
 
 
 # =============================================================================
@@ -63,7 +63,7 @@ build CMakeFiles/c.dir/ex1_extra.c.obj: C_COMPILER__c_unscanned_Debug D$:/Repo/c
 #############################################
 # Link the executable c.exe
 
-build c.exe: C_EXECUTABLE_LINKER__c_Debug CMakeFiles/c.dir/ex1_extra.c.obj
+build c.exe: C_EXECUTABLE_LINKER__c_Debug CMakeFiles/c.dir/Lab4/ex4_extra2.c.obj
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\c.dir

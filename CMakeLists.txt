@@ -4,5 +4,5 @@ project(c C)
 set(CMAKE_C_STANDARD 99)
 
 add_executable(c
-    Lab1/ex1_extra.c
+    Lab4/ex4_extra2.c
 )
