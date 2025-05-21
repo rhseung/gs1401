@@ -72,28 +72,28 @@ include CMakeFiles/c.dir/flags.make
 CMakeFiles/c.dir/codegen:
 .PHONY : CMakeFiles/c.dir/codegen
 
-CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o: CMakeFiles/c.dir/flags.make
-CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o: /Users/rhseung/Documents/GitHub/c/lab/Lab9/ex9_2.c
-CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o: CMakeFiles/c.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/rhseung/Documents/GitHub/c/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o"
-	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o -MF CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o.d -o CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o -c /Users/rhseung/Documents/GitHub/c/lab/Lab9/ex9_2.c
+CMakeFiles/c.dir/study/implement_calloc.c.o: CMakeFiles/c.dir/flags.make
+CMakeFiles/c.dir/study/implement_calloc.c.o: /Users/rhseung/Documents/GitHub/c/study/implement_calloc.c
+CMakeFiles/c.dir/study/implement_calloc.c.o: CMakeFiles/c.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/rhseung/Documents/GitHub/c/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/c.dir/study/implement_calloc.c.o"
+	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/c.dir/study/implement_calloc.c.o -MF CMakeFiles/c.dir/study/implement_calloc.c.o.d -o CMakeFiles/c.dir/study/implement_calloc.c.o -c /Users/rhseung/Documents/GitHub/c/study/implement_calloc.c
 
-CMakeFiles/c.dir/lab/Lab9/ex9_2.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/c.dir/lab/Lab9/ex9_2.c.i"
-	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/rhseung/Documents/GitHub/c/lab/Lab9/ex9_2.c > CMakeFiles/c.dir/lab/Lab9/ex9_2.c.i
+CMakeFiles/c.dir/study/implement_calloc.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/c.dir/study/implement_calloc.c.i"
+	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/rhseung/Documents/GitHub/c/study/implement_calloc.c > CMakeFiles/c.dir/study/implement_calloc.c.i
 
-CMakeFiles/c.dir/lab/Lab9/ex9_2.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/c.dir/lab/Lab9/ex9_2.c.s"
-	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/rhseung/Documents/GitHub/c/lab/Lab9/ex9_2.c -o CMakeFiles/c.dir/lab/Lab9/ex9_2.c.s
+CMakeFiles/c.dir/study/implement_calloc.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/c.dir/study/implement_calloc.c.s"
+	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/rhseung/Documents/GitHub/c/study/implement_calloc.c -o CMakeFiles/c.dir/study/implement_calloc.c.s
 
 # Object files for target c
 c_OBJECTS = \
-"CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o"
+"CMakeFiles/c.dir/study/implement_calloc.c.o"
 
 # External object files for target c
 c_EXTERNAL_OBJECTS =
 
-c : CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o
+c : CMakeFiles/c.dir/study/implement_calloc.c.o
 c : CMakeFiles/c.dir/build.make
 c : CMakeFiles/c.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/rhseung/Documents/GitHub/c/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C executable c"

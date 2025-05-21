@@ -26,8 +26,6 @@ int main() {
 
     printf("Sum: %d\nAverage: %.2f\n", sum, (float) sum / (r * c));
 
-    for (int i = 0; i < r; ++i)
-        free(arr[i]);
     free(arr);
 
     return 0;

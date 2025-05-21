@@ -129,29 +129,29 @@ c/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/build
 .PHONY : c/fast
 
-lab/Lab9/ex9_2.o: lab/Lab9/ex9_2.c.o
-.PHONY : lab/Lab9/ex9_2.o
+study/implement_calloc.o: study/implement_calloc.c.o
+.PHONY : study/implement_calloc.o
 
 # target to build an object file
-lab/Lab9/ex9_2.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o
-.PHONY : lab/Lab9/ex9_2.c.o
+study/implement_calloc.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/implement_calloc.c.o
+.PHONY : study/implement_calloc.c.o
 
-lab/Lab9/ex9_2.i: lab/Lab9/ex9_2.c.i
-.PHONY : lab/Lab9/ex9_2.i
+study/implement_calloc.i: study/implement_calloc.c.i
+.PHONY : study/implement_calloc.i
 
 # target to preprocess a source file
-lab/Lab9/ex9_2.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/lab/Lab9/ex9_2.c.i
-.PHONY : lab/Lab9/ex9_2.c.i
+study/implement_calloc.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/implement_calloc.c.i
+.PHONY : study/implement_calloc.c.i
 
-lab/Lab9/ex9_2.s: lab/Lab9/ex9_2.c.s
-.PHONY : lab/Lab9/ex9_2.s
+study/implement_calloc.s: study/implement_calloc.c.s
+.PHONY : study/implement_calloc.s
 
 # target to generate assembly for a file
-lab/Lab9/ex9_2.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/lab/Lab9/ex9_2.c.s
-.PHONY : lab/Lab9/ex9_2.c.s
+study/implement_calloc.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/implement_calloc.c.s
+.PHONY : study/implement_calloc.c.s
 
 # Help Target
 help:
@@ -162,9 +162,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... c"
-	@echo "... lab/Lab9/ex9_2.o"
-	@echo "... lab/Lab9/ex9_2.i"
-	@echo "... lab/Lab9/ex9_2.s"
+	@echo "... study/implement_calloc.o"
+	@echo "... study/implement_calloc.i"
+	@echo "... study/implement_calloc.s"
 .PHONY : help
 
 

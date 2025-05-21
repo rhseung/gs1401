@@ -1,4 +1,6 @@
 int main() {
+    // c언어의 const 키워드는 전부 compile error임. 메모리 상에서 달라지는 건 아니라서 강제로 type cast해서 값을 바꿀 수 있음.
+
     int a = 10;
     int b = 20;
     int* pa = &a;

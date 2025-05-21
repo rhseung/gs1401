@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o"
-  "CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o.d"
+  "CMakeFiles/c.dir/study/implement_calloc.c.o"
+  "CMakeFiles/c.dir/study/implement_calloc.c.o.d"
   "c"
   "c.pdb"
 )
