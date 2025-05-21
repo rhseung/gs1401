@@ -48,10 +48,10 @@ cmake_force:
 SHELL = /bin/sh
 
 # The CMake executable.
-CMAKE_COMMAND = /Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake
+CMAKE_COMMAND = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake
 
 # The command to remove a file.
-RM = /Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E rm -f
+RM = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E rm -f
 
 # Escaping for special characters.
 EQUALS = =
@@ -68,7 +68,7 @@ CMAKE_BINARY_DIR = /Users/rhseung/Documents/GitHub/c/cmake-build-debug
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "No interactive CMake dialog available..."
-	/Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
+	/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
 .PHONY : edit_cache
 
 # Special rule for the target edit_cache
@@ -78,7 +78,7 @@ edit_cache/fast: edit_cache
 # Special rule for the target rebuild_cache
 rebuild_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake to regenerate build system..."
-	/Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+	/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
 .PHONY : rebuild_cache
 
 # Special rule for the target rebuild_cache
@@ -129,29 +129,29 @@ c/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/build
 .PHONY : c/fast
 
-Lab7/ex7_3.o: Lab7/ex7_3.c.o
-.PHONY : Lab7/ex7_3.o
+lab/Lab9/ex9_2.o: lab/Lab9/ex9_2.c.o
+.PHONY : lab/Lab9/ex9_2.o
 
 # target to build an object file
-Lab7/ex7_3.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/Lab7/ex7_3.c.o
-.PHONY : Lab7/ex7_3.c.o
+lab/Lab9/ex9_2.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o
+.PHONY : lab/Lab9/ex9_2.c.o
 
-Lab7/ex7_3.i: Lab7/ex7_3.c.i
-.PHONY : Lab7/ex7_3.i
+lab/Lab9/ex9_2.i: lab/Lab9/ex9_2.c.i
+.PHONY : lab/Lab9/ex9_2.i
 
 # target to preprocess a source file
-Lab7/ex7_3.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/Lab7/ex7_3.c.i
-.PHONY : Lab7/ex7_3.c.i
+lab/Lab9/ex9_2.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/lab/Lab9/ex9_2.c.i
+.PHONY : lab/Lab9/ex9_2.c.i
 
-Lab7/ex7_3.s: Lab7/ex7_3.c.s
-.PHONY : Lab7/ex7_3.s
+lab/Lab9/ex9_2.s: lab/Lab9/ex9_2.c.s
+.PHONY : lab/Lab9/ex9_2.s
 
 # target to generate assembly for a file
-Lab7/ex7_3.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/Lab7/ex7_3.c.s
-.PHONY : Lab7/ex7_3.c.s
+lab/Lab9/ex9_2.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/lab/Lab9/ex9_2.c.s
+.PHONY : lab/Lab9/ex9_2.c.s
 
 # Help Target
 help:
@@ -162,9 +162,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... c"
-	@echo "... Lab7/ex7_3.o"
-	@echo "... Lab7/ex7_3.i"
-	@echo "... Lab7/ex7_3.s"
+	@echo "... lab/Lab9/ex9_2.o"
+	@echo "... lab/Lab9/ex9_2.i"
+	@echo "... lab/Lab9/ex9_2.s"
 .PHONY : help
 
 

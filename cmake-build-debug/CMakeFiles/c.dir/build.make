@@ -44,10 +44,10 @@ cmake_force:
 SHELL = /bin/sh
 
 # The CMake executable.
-CMAKE_COMMAND = /Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake
+CMAKE_COMMAND = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake
 
 # The command to remove a file.
-RM = /Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E rm -f
+RM = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E rm -f
 
 # Escaping for special characters.
 EQUALS = =
@@ -72,28 +72,28 @@ include CMakeFiles/c.dir/flags.make
 CMakeFiles/c.dir/codegen:
 .PHONY : CMakeFiles/c.dir/codegen
 
-CMakeFiles/c.dir/Lab7/ex7_3.c.o: CMakeFiles/c.dir/flags.make
-CMakeFiles/c.dir/Lab7/ex7_3.c.o: /Users/rhseung/Documents/GitHub/c/Lab7/ex7_3.c
-CMakeFiles/c.dir/Lab7/ex7_3.c.o: CMakeFiles/c.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/rhseung/Documents/GitHub/c/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/c.dir/Lab7/ex7_3.c.o"
-	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/c.dir/Lab7/ex7_3.c.o -MF CMakeFiles/c.dir/Lab7/ex7_3.c.o.d -o CMakeFiles/c.dir/Lab7/ex7_3.c.o -c /Users/rhseung/Documents/GitHub/c/Lab7/ex7_3.c
+CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o: CMakeFiles/c.dir/flags.make
+CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o: /Users/rhseung/Documents/GitHub/c/lab/Lab9/ex9_2.c
+CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o: CMakeFiles/c.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/rhseung/Documents/GitHub/c/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o"
+	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o -MF CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o.d -o CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o -c /Users/rhseung/Documents/GitHub/c/lab/Lab9/ex9_2.c
 
-CMakeFiles/c.dir/Lab7/ex7_3.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/c.dir/Lab7/ex7_3.c.i"
-	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/rhseung/Documents/GitHub/c/Lab7/ex7_3.c > CMakeFiles/c.dir/Lab7/ex7_3.c.i
+CMakeFiles/c.dir/lab/Lab9/ex9_2.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/c.dir/lab/Lab9/ex9_2.c.i"
+	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/rhseung/Documents/GitHub/c/lab/Lab9/ex9_2.c > CMakeFiles/c.dir/lab/Lab9/ex9_2.c.i
 
-CMakeFiles/c.dir/Lab7/ex7_3.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/c.dir/Lab7/ex7_3.c.s"
-	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/rhseung/Documents/GitHub/c/Lab7/ex7_3.c -o CMakeFiles/c.dir/Lab7/ex7_3.c.s
+CMakeFiles/c.dir/lab/Lab9/ex9_2.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/c.dir/lab/Lab9/ex9_2.c.s"
+	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/rhseung/Documents/GitHub/c/lab/Lab9/ex9_2.c -o CMakeFiles/c.dir/lab/Lab9/ex9_2.c.s
 
 # Object files for target c
 c_OBJECTS = \
-"CMakeFiles/c.dir/Lab7/ex7_3.c.o"
+"CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o"
 
 # External object files for target c
 c_EXTERNAL_OBJECTS =
 
-c : CMakeFiles/c.dir/Lab7/ex7_3.c.o
+c : CMakeFiles/c.dir/lab/Lab9/ex9_2.c.o
 c : CMakeFiles/c.dir/build.make
 c : CMakeFiles/c.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/rhseung/Documents/GitHub/c/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C executable c"

@@ -1,7 +1,7 @@
 import argparse
-import paramiko
 import json
-from scp import SCPClient
+import subprocess
+import pyperclip
 from pathlib import Path, PurePosixPath
 
 if __name__ == "__main__":
@@ -13,10 +13,11 @@ if __name__ == "__main__":
         security = json.load(f)
 
     student_id = f"s{security['id']}"
-    passwd = security['passwd']
     class_number = security['class_number']
 
+    # ex. /Users/rhseung/Documents/GitHub/c/Lab7
     local_dir_path = Path(args.lab_dir)
+    # ex. /home/s2025/s20255070/Lab7
     remote_dir_path = PurePosixPath(f"/home/{student_id[:5]}/{student_id}/{local_dir_path.name}")
 
     if not local_dir_path.is_dir():
@@ -24,28 +25,15 @@ if __name__ == "__main__":
     elif not all(f.suffix == '.c' for f in local_dir_path.iterdir()):
         raise NameError(f"{local_dir_path} should be directory of C files")
 
-    ssh = paramiko.SSHClient()
-    ssh.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-    ssh.connect("cse.gist.ac.kr", username=student_id, password=passwd)
+    print("ssh running...")
+    subprocess.run(["ssh", f"{student_id}@cse.gist.ac.kr", f"mkdir -p {remote_dir_path}"])
 
-    scp = SCPClient(ssh.get_transport())
-    ssh.exec_command(f"mkdir {local_dir_path.name}")
+    print("scp running...")
+    subprocess.run(["scp", "-r", str(local_dir_path), f"{student_id}@cse.gist.ac.kr:{remote_dir_path.parent}"])
 
-    remote_files = []
-    for local_f in local_dir_path.iterdir():
-        remote_f = PurePosixPath(local_dir_path.name) / local_f.name
-        remote_files.append(remote_f)
-        print(f"{local_f} => {remote_f}")
-        scp.put(str(local_f), str(remote_f))
-
-    print()
-    cmd = f"~gs1401/bin/submit {local_dir_path.name}_{class_number} {' '.join(map(str, remote_files))}"
+    print("\nsubmitting...")
+    cmd = (f"cd {remote_dir_path.name} && "
+           f"~gs1401/bin/submit {local_dir_path.name}_{class_number} {' '.join(str(f.name) for f in local_dir_path.iterdir())} && "
+           f"~gs1401/bin/submit -check")
+    pyperclip.copy(cmd)
     print(cmd)
-
-    stdin, stdout, stderr = ssh.exec_command("~gs1401/bin/submit -check")
-    print(stdout.read().decode())
-
-    print("Submitted!")
-
-    scp.close()
-    ssh.close()
