@@ -14,7 +14,7 @@ int main() {
     for (int i = 0; i < r; ++i)
         arr[i] = malloc(sizeof(int) * c);
 
-    printf("Enter %d integers: ", r * c);
+    printf("Enter %d integers:\n", r * c);
     for (int i = 0; i < r; ++i)
         for (int j = 0; j < c; ++j)
             scanf("%d", &arr[i][j]);

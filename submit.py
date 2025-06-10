@@ -21,9 +21,9 @@ if __name__ == "__main__":
     remote_dir_path = PurePosixPath(f"/home/{student_id[:5]}/{student_id}/{local_dir_path.name}")
 
     if not local_dir_path.is_dir():
-        raise NameError(f"{local_dir_path} should be directory")
-    elif not all(f.suffix == '.c' for f in local_dir_path.iterdir()):
-        raise NameError(f"{local_dir_path} should be directory of C files")
+        raise NameError(f"{local_dir_path}는 디렉토리여야 합니다.")
+    elif not any(f.suffix == '.c' for f in local_dir_path.iterdir()):
+        raise NameError(f"{local_dir_path}에는 .c 파일이 없습니다.")
 
     print("ssh running...")
     subprocess.run(["ssh", f"{student_id}@cse.gist.ac.kr", f"mkdir -p {remote_dir_path}"])
@@ -33,7 +33,8 @@ if __name__ == "__main__":
 
     print("\nsubmitting...")
     cmd = (f"cd {remote_dir_path.name} && "
-           f"~gs1401/bin/submit {local_dir_path.name}_{class_number} {' '.join(str(f.name) for f in local_dir_path.iterdir())} && "
+           f"~gs1401/bin/submit {local_dir_path.name}_{class_number} "
+           f"{' '.join(f.name for f in local_dir_path.iterdir() if f.suffix == '.c')} && "
            f"~gs1401/bin/submit -check")
     pyperclip.copy(cmd)
     print(cmd)
