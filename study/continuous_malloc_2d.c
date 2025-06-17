@@ -17,7 +17,7 @@ int main() {
 
     for (int i = 0; i < r; ++i) {
         for (int j = 0; j < c; ++j) {
-            printf("A[%d][%d]=%u\n", i, j, (int)&A[i][j] % 100);
+            printf("A[%d][%d]=%u\n", i, j, (int) &A[i][j] % 100);
         }
     }
 

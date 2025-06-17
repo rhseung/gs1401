@@ -8,6 +8,8 @@ int main() {
     *(++c) = 'A';           // compile error - can not modify address
     printf("%s\n", c);
 
+    const char c6[]; // 이러면 runtime error 대신 compile error로 대신 가능
+
     /*
      * string literal "Hello" 는 read-only memory에 저장됨.
      * c2[0] = 'A'로 c2의 내용을 수정하려 하는건 UB.

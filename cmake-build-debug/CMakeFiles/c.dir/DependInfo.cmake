@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/rhseung/Documents/GitHub/c/study/memory_structure_test.c" "CMakeFiles/c.dir/study/memory_structure_test.c.o" "gcc" "CMakeFiles/c.dir/study/memory_structure_test.c.o.d"
+  "/Users/rhseung/Documents/GitHub/c/study/binary_file_test.c" "CMakeFiles/c.dir/study/binary_file_test.c.o" "gcc" "CMakeFiles/c.dir/study/binary_file_test.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

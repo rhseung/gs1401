@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/c.dir/study/memory_structure_test.c.o"
-  "CMakeFiles/c.dir/study/memory_structure_test.c.o.d"
+  "CMakeFiles/c.dir/study/binary_file_test.c.o"
+  "CMakeFiles/c.dir/study/binary_file_test.c.o.d"
   "c"
   "c.pdb"
 )

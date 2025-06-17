@@ -67,6 +67,11 @@ struct l {
     int b;
 };
 
+struct aaa {
+    char c;
+    short b;
+};
+
 // 4 (4) 8 4 (4)
 struct m {
     int a;

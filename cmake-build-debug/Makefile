@@ -48,10 +48,10 @@ cmake_force:
 SHELL = /bin/sh
 
 # The CMake executable.
-CMAKE_COMMAND = /Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake
+CMAKE_COMMAND = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake
 
 # The command to remove a file.
-RM = /Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E rm -f
+RM = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E rm -f
 
 # Escaping for special characters.
 EQUALS = =
@@ -68,7 +68,7 @@ CMAKE_BINARY_DIR = /Users/rhseung/Documents/GitHub/c/cmake-build-debug
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "No interactive CMake dialog available..."
-	/Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
+	/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
 .PHONY : edit_cache
 
 # Special rule for the target edit_cache
@@ -78,7 +78,7 @@ edit_cache/fast: edit_cache
 # Special rule for the target rebuild_cache
 rebuild_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake to regenerate build system..."
-	/Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+	/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
 .PHONY : rebuild_cache
 
 # Special rule for the target rebuild_cache
@@ -129,29 +129,29 @@ c/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/build
 .PHONY : c/fast
 
-study/memory_structure_test.o: study/memory_structure_test.c.o
-.PHONY : study/memory_structure_test.o
+study/binary_file_test.o: study/binary_file_test.c.o
+.PHONY : study/binary_file_test.o
 
 # target to build an object file
-study/memory_structure_test.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/memory_structure_test.c.o
-.PHONY : study/memory_structure_test.c.o
+study/binary_file_test.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/binary_file_test.c.o
+.PHONY : study/binary_file_test.c.o
 
-study/memory_structure_test.i: study/memory_structure_test.c.i
-.PHONY : study/memory_structure_test.i
+study/binary_file_test.i: study/binary_file_test.c.i
+.PHONY : study/binary_file_test.i
 
 # target to preprocess a source file
-study/memory_structure_test.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/memory_structure_test.c.i
-.PHONY : study/memory_structure_test.c.i
+study/binary_file_test.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/binary_file_test.c.i
+.PHONY : study/binary_file_test.c.i
 
-study/memory_structure_test.s: study/memory_structure_test.c.s
-.PHONY : study/memory_structure_test.s
+study/binary_file_test.s: study/binary_file_test.c.s
+.PHONY : study/binary_file_test.s
 
 # target to generate assembly for a file
-study/memory_structure_test.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/memory_structure_test.c.s
-.PHONY : study/memory_structure_test.c.s
+study/binary_file_test.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/binary_file_test.c.s
+.PHONY : study/binary_file_test.c.s
 
 # Help Target
 help:
@@ -162,9 +162,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... c"
-	@echo "... study/memory_structure_test.o"
-	@echo "... study/memory_structure_test.i"
-	@echo "... study/memory_structure_test.s"
+	@echo "... study/binary_file_test.o"
+	@echo "... study/binary_file_test.i"
+	@echo "... study/binary_file_test.s"
 .PHONY : help
 
 
