@@ -48,10 +48,10 @@ cmake_force:
 SHELL = /bin/sh
 
 # The CMake executable.
-CMAKE_COMMAND = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake
+CMAKE_COMMAND = /Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake
 
 # The command to remove a file.
-RM = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E rm -f
+RM = /Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E rm -f
 
 # Escaping for special characters.
 EQUALS = =
@@ -68,7 +68,7 @@ CMAKE_BINARY_DIR = /Users/rhseung/Documents/GitHub/c/cmake-build-debug
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "No interactive CMake dialog available..."
-	/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
+	/Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
 .PHONY : edit_cache
 
 # Special rule for the target edit_cache
@@ -78,7 +78,7 @@ edit_cache/fast: edit_cache
 # Special rule for the target rebuild_cache
 rebuild_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake to regenerate build system..."
-	/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+	/Users/rhseung/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
 .PHONY : rebuild_cache
 
 # Special rule for the target rebuild_cache
@@ -129,29 +129,29 @@ c/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/build
 .PHONY : c/fast
 
-study/binary_file_test.o: study/binary_file_test.c.o
-.PHONY : study/binary_file_test.o
+study/doriol.o: study/doriol.c.o
+.PHONY : study/doriol.o
 
 # target to build an object file
-study/binary_file_test.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/binary_file_test.c.o
-.PHONY : study/binary_file_test.c.o
+study/doriol.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/doriol.c.o
+.PHONY : study/doriol.c.o
 
-study/binary_file_test.i: study/binary_file_test.c.i
-.PHONY : study/binary_file_test.i
+study/doriol.i: study/doriol.c.i
+.PHONY : study/doriol.i
 
 # target to preprocess a source file
-study/binary_file_test.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/binary_file_test.c.i
-.PHONY : study/binary_file_test.c.i
+study/doriol.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/doriol.c.i
+.PHONY : study/doriol.c.i
 
-study/binary_file_test.s: study/binary_file_test.c.s
-.PHONY : study/binary_file_test.s
+study/doriol.s: study/doriol.c.s
+.PHONY : study/doriol.s
 
 # target to generate assembly for a file
-study/binary_file_test.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/binary_file_test.c.s
-.PHONY : study/binary_file_test.c.s
+study/doriol.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/doriol.c.s
+.PHONY : study/doriol.c.s
 
 # Help Target
 help:
@@ -162,9 +162,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... c"
-	@echo "... study/binary_file_test.o"
-	@echo "... study/binary_file_test.i"
-	@echo "... study/binary_file_test.s"
+	@echo "... study/doriol.o"
+	@echo "... study/doriol.i"
+	@echo "... study/doriol.s"
 .PHONY : help
 
 
