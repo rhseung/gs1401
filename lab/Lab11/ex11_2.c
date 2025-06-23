@@ -1,5 +1,4 @@
 #include <stdio.h>
-#include <stdbool.h>
 
 int main() {
     FILE* fp = fopen("numbers.txt", "r");
@@ -10,8 +9,9 @@ int main() {
     }
 
     int sum = 0, tmp;
-    while (!feof(fp)) {
+    while (1) {
         fscanf(fp, "%d", &tmp);
+        if (feof(fp)) break;
         sum += tmp;
     }
 

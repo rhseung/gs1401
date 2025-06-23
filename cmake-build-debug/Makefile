@@ -129,29 +129,29 @@ c/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/build
 .PHONY : c/fast
 
-study/doriol.o: study/doriol.c.o
-.PHONY : study/doriol.o
+lab/Lab11/ex11_2.o: lab/Lab11/ex11_2.c.o
+.PHONY : lab/Lab11/ex11_2.o
 
 # target to build an object file
-study/doriol.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/doriol.c.o
-.PHONY : study/doriol.c.o
+lab/Lab11/ex11_2.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o
+.PHONY : lab/Lab11/ex11_2.c.o
 
-study/doriol.i: study/doriol.c.i
-.PHONY : study/doriol.i
+lab/Lab11/ex11_2.i: lab/Lab11/ex11_2.c.i
+.PHONY : lab/Lab11/ex11_2.i
 
 # target to preprocess a source file
-study/doriol.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/doriol.c.i
-.PHONY : study/doriol.c.i
+lab/Lab11/ex11_2.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/lab/Lab11/ex11_2.c.i
+.PHONY : lab/Lab11/ex11_2.c.i
 
-study/doriol.s: study/doriol.c.s
-.PHONY : study/doriol.s
+lab/Lab11/ex11_2.s: lab/Lab11/ex11_2.c.s
+.PHONY : lab/Lab11/ex11_2.s
 
 # target to generate assembly for a file
-study/doriol.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/study/doriol.c.s
-.PHONY : study/doriol.c.s
+lab/Lab11/ex11_2.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/c.dir/build.make CMakeFiles/c.dir/lab/Lab11/ex11_2.c.s
+.PHONY : lab/Lab11/ex11_2.c.s
 
 # Help Target
 help:
@@ -162,9 +162,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... c"
-	@echo "... study/doriol.o"
-	@echo "... study/doriol.i"
-	@echo "... study/doriol.s"
+	@echo "... lab/Lab11/ex11_2.o"
+	@echo "... lab/Lab11/ex11_2.i"
+	@echo "... lab/Lab11/ex11_2.s"
 .PHONY : help
 
 

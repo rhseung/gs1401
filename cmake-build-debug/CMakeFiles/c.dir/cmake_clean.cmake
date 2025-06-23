@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/c.dir/study/doriol.c.o"
-  "CMakeFiles/c.dir/study/doriol.c.o.d"
+  "CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o"
+  "CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o.d"
   "c"
   "c.pdb"
 )

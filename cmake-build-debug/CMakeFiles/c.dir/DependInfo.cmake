@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/rhseung/Documents/GitHub/c/study/doriol.c" "CMakeFiles/c.dir/study/doriol.c.o" "gcc" "CMakeFiles/c.dir/study/doriol.c.o.d"
+  "/Users/rhseung/Documents/GitHub/c/lab/Lab11/ex11_2.c" "CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o" "gcc" "CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

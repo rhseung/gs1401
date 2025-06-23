@@ -72,28 +72,28 @@ include CMakeFiles/c.dir/flags.make
 CMakeFiles/c.dir/codegen:
 .PHONY : CMakeFiles/c.dir/codegen
 
-CMakeFiles/c.dir/study/doriol.c.o: CMakeFiles/c.dir/flags.make
-CMakeFiles/c.dir/study/doriol.c.o: /Users/rhseung/Documents/GitHub/c/study/doriol.c
-CMakeFiles/c.dir/study/doriol.c.o: CMakeFiles/c.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/rhseung/Documents/GitHub/c/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/c.dir/study/doriol.c.o"
-	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/c.dir/study/doriol.c.o -MF CMakeFiles/c.dir/study/doriol.c.o.d -o CMakeFiles/c.dir/study/doriol.c.o -c /Users/rhseung/Documents/GitHub/c/study/doriol.c
+CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o: CMakeFiles/c.dir/flags.make
+CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o: /Users/rhseung/Documents/GitHub/c/lab/Lab11/ex11_2.c
+CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o: CMakeFiles/c.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/rhseung/Documents/GitHub/c/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o -MF CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o.d -o CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o -c /Users/rhseung/Documents/GitHub/c/lab/Lab11/ex11_2.c
 
-CMakeFiles/c.dir/study/doriol.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/c.dir/study/doriol.c.i"
-	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/rhseung/Documents/GitHub/c/study/doriol.c > CMakeFiles/c.dir/study/doriol.c.i
+CMakeFiles/c.dir/lab/Lab11/ex11_2.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/c.dir/lab/Lab11/ex11_2.c.i"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/rhseung/Documents/GitHub/c/lab/Lab11/ex11_2.c > CMakeFiles/c.dir/lab/Lab11/ex11_2.c.i
 
-CMakeFiles/c.dir/study/doriol.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/c.dir/study/doriol.c.s"
-	/Library/Developer/CommandLineTools/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/rhseung/Documents/GitHub/c/study/doriol.c -o CMakeFiles/c.dir/study/doriol.c.s
+CMakeFiles/c.dir/lab/Lab11/ex11_2.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/c.dir/lab/Lab11/ex11_2.c.s"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/rhseung/Documents/GitHub/c/lab/Lab11/ex11_2.c -o CMakeFiles/c.dir/lab/Lab11/ex11_2.c.s
 
 # Object files for target c
 c_OBJECTS = \
-"CMakeFiles/c.dir/study/doriol.c.o"
+"CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o"
 
 # External object files for target c
 c_EXTERNAL_OBJECTS =
 
-c : CMakeFiles/c.dir/study/doriol.c.o
+c : CMakeFiles/c.dir/lab/Lab11/ex11_2.c.o
 c : CMakeFiles/c.dir/build.make
 c : CMakeFiles/c.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/rhseung/Documents/GitHub/c/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C executable c"

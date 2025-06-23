@@ -4,5 +4,5 @@ project(c C)
 set(CMAKE_C_STANDARD 99)
 
 add_executable(c
-        study/doriol.c
+        lab/Lab11/ex11_2.c
 )
